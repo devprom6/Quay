@@ -1,20 +1,15 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 234,
+      "consecutiveFailures": 235,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-12T08:19:12.746Z",
+      "lastCheckedAt": "2026-12-13T00:16:42.018Z",
       "today": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "up": 0,
         "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-13",
-          "up": 7,
-          "down": 1
-        },
         {
           "date": "2026-09-14",
           "up": 5,
@@ -459,6 +454,11 @@
           "date": "2026-12-11",
           "up": 0,
           "down": 2
+        },
+        {
+          "date": "2026-12-12",
+          "up": 0,
+          "down": 1
         }
       ],
       "lastError": "https://quay-api.onrender.com/health -> HTTP 503"
@@ -466,18 +466,13 @@
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-12T08:19:12.928Z",
+      "lastCheckedAt": "2026-12-13T00:16:42.140Z",
       "today": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "up": 1,
         "down": 0
       },
       "history": [
-        {
-          "date": "2026-09-13",
-          "up": 8,
-          "down": 0
-        },
         {
           "date": "2026-09-14",
           "up": 5,
@@ -921,26 +916,26 @@
         {
           "date": "2026-12-11",
           "up": 2,
+          "down": 0
+        },
+        {
+          "date": "2026-12-12",
+          "up": 1,
           "down": 0
         }
       ],
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1309,
+      "consecutiveFailures": 1310,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-12T08:19:13.036Z",
+      "lastCheckedAt": "2026-12-13T00:16:42.250Z",
       "today": {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "up": 0,
         "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-13",
-          "up": 0,
-          "down": 8
-        },
         {
           "date": "2026-09-14",
           "up": 0,
@@ -1385,6 +1380,11 @@
           "date": "2026-12-11",
           "up": 0,
           "down": 2
+        },
+        {
+          "date": "2026-12-12",
+          "up": 0,
+          "down": 1
         }
       ],
       "lastError": "POST https://quay-api.onrender.com/links -> HTTP 503 (expected 201)"
