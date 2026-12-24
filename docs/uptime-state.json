@@ -1,20 +1,15 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 274,
+      "consecutiveFailures": 275,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-23T21:34:20.270Z",
+      "lastCheckedAt": "2026-12-24T01:49:54.726Z",
       "today": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "up": 0,
-        "down": 4
+        "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-24",
-          "up": 0,
-          "down": 6
-        },
         {
           "date": "2026-09-25",
           "up": 0,
@@ -457,6 +452,11 @@
         },
         {
           "date": "2026-12-22",
+          "up": 0,
+          "down": 4
+        },
+        {
+          "date": "2026-12-23",
           "up": 0,
           "down": 4
         }
@@ -466,18 +466,13 @@
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-23T21:34:20.448Z",
+      "lastCheckedAt": "2026-12-24T01:49:54.893Z",
       "today": {
-        "date": "2026-12-23",
-        "up": 4,
+        "date": "2026-12-24",
+        "up": 1,
         "down": 0
       },
       "history": [
-        {
-          "date": "2026-09-24",
-          "up": 6,
-          "down": 0
-        },
         {
           "date": "2026-09-25",
           "up": 6,
@@ -920,6 +915,11 @@
         },
         {
           "date": "2026-12-22",
+          "up": 4,
+          "down": 0
+        },
+        {
+          "date": "2026-12-23",
           "up": 4,
           "down": 0
         }
@@ -927,20 +927,15 @@
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1349,
+      "consecutiveFailures": 1350,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-23T21:34:20.553Z",
+      "lastCheckedAt": "2026-12-24T01:49:55.010Z",
       "today": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "up": 0,
-        "down": 4
+        "down": 1
       },
       "history": [
-        {
-          "date": "2026-09-24",
-          "up": 0,
-          "down": 6
-        },
         {
           "date": "2026-09-25",
           "up": 0,
@@ -1383,6 +1378,11 @@
         },
         {
           "date": "2026-12-22",
+          "up": 0,
+          "down": 4
+        },
+        {
+          "date": "2026-12-23",
           "up": 0,
           "down": 4
         }
